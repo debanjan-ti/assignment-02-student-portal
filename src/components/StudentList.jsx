@@ -12,7 +12,7 @@ function StudentList({ students, sortOrder, onSortChange, sectionNote }) {
       <div className="toolbar">
         <div className="toolbar-info">
           <h2>Academic Directory</h2>
-          <p>
+          <p aria-live="polite">
             {sectionNote} &mdash; Showing <strong>{students.length}</strong>{' '}
             records ({SORT_LABELS[sortOrder]})
           </p>
