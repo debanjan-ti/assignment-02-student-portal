@@ -36,6 +36,11 @@ function App() {
       <Header
         university={PORTAL_INFO.university}
         location={PORTAL_INFO.location}
+        website={PORTAL_INFO.website}
+        websiteLabel={PORTAL_INFO.websiteLabel}
+        email={PORTAL_INFO.email}
+        phone={PORTAL_INFO.phone}
+        logoUrl={PORTAL_INFO.logoUrl}
         title={PORTAL_INFO.title}
         subtitle={PORTAL_INFO.subtitle}
         session={PORTAL_INFO.session}
@@ -59,6 +64,11 @@ function App() {
       <Footer
         university={PORTAL_INFO.university}
         location={PORTAL_INFO.location}
+        website={PORTAL_INFO.website}
+        websiteLabel={PORTAL_INFO.websiteLabel}
+        email={PORTAL_INFO.email}
+        phone={PORTAL_INFO.phone}
+        logoUrl={PORTAL_INFO.logoUrl}
         session={PORTAL_INFO.session}
         note={PORTAL_INFO.footerNote}
         totalRecords={totalStudents}

@@ -1,36 +1,60 @@
-function Header({ university, location, title, subtitle, session, stats }) {
+function Header({
+  university,
+  location,
+  website,
+  websiteLabel,
+  email,
+  phone,
+  logoUrl,
+  title,
+  subtitle,
+  session,
+  stats,
+}) {
   return (
     <header className="inst-header">
       <div className="inst-topbar">
         <div className="container inst-topbar-inner">
-          <span>{university} &middot; {location}</span>
-          <span>{session}</span>
+          <span>{location}</span>
+          <div className="topbar-links">
+            <a href={`mailto:${email}`}>{email}</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href={`tel:${phone.replace(/\s+/g, '')}`}>{phone}</a>
+            <span aria-hidden="true">&middot;</span>
+            <span>{session}</span>
+          </div>
         </div>
       </div>
 
       <div className="inst-masthead">
         <div className="container masthead-inner">
-          <div className="masthead-brand">
-            <div className="inst-crest" aria-hidden="true">
-              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
-                <path
-                  d="M24 4L6 11v13c0 11.4 7.7 19.6 18 22 10.3-2.4 18-10.6 18-22V11L24 4Z"
-                  fill="#12263f"
-                  stroke="#b08a3e"
-                  strokeWidth="2"
-                />
-                <path
-                  d="M16 19h16M24 19v14M19 33h10"
-                  stroke="#f4efe3"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                />
-              </svg>
-            </div>
-            <div>
-              <p className="inst-university">{university}</p>
+          <div className="masthead-brand-col">
+            <a
+              href={website}
+              target="_blank"
+              rel="noreferrer"
+              className="tiu-logo-link"
+              aria-label={`Visit ${university} official website`}
+            >
+              <img
+                src={logoUrl}
+                alt={`${university} Official Logo`}
+                className="tiu-logo-img"
+              />
+            </a>
+            <div className="masthead-title-row">
               <h1 className="inst-title">{title}</h1>
-              <p className="inst-subtitle">{subtitle}</p>
+              <p className="inst-subtitle">
+                {subtitle} &middot;{' '}
+                <a
+                  href={website}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inst-site-link"
+                >
+                  {websiteLabel}
+                </a>
+              </p>
             </div>
           </div>
 

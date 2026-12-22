@@ -45,12 +45,18 @@ function createAvatarDataUri({ initials, bgStart, bgEnd, accent, hairStyle }) {
 }
 
 export const PORTAL_INFO = {
-  university: 'Techno India University',
-  location: 'Salt Lake, Kolkata, West Bengal',
+  university: 'Techno India University, West Bengal',
+  shortName: 'Techno India University',
+  location: 'EM-4, Sector-V, Salt Lake, Kolkata – 700091, West Bengal',
+  website: 'https://www.technoindiauniversity.ac.in',
+  websiteLabel: 'www.technoindiauniversity.ac.in',
+  email: 'info@technoindiauniversity.ac.in',
+  phone: '+91 9836544419',
+  logoUrl: `${import.meta.env.BASE_URL}images/tiu-logo.png`,
   title: 'Student Information Portal',
-  subtitle: 'Office of Academic Records & Examination Cell',
+  subtitle: 'Department of Computer Applications & Allied Disciplines',
   session: 'Academic Session 2023–2027',
-  sectionNote: 'Sample Directory · BCA (H) & Allied Departments',
+  sectionNote: 'Student Directory · BCA (H) & Allied Departments',
   footerNote: 'Developed for academic coursework using React Props.',
 };
 
